@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/assets/logo-black.png">
+  <title>How to Take Voice Notes While Driving on iPhone (Hands-Free) | Noogat</title>
+  <meta name="description" content="Three hands-free ways to save a thought while driving on iPhone: Siri and Apple Notes, Voice Memos, and Noogat. What each one does well, and how to set it up in a minute.">
+  <meta property="og:title" content="How to Take Voice Notes While Driving — Hands-Free on iPhone" />
+  <meta property="og:description" content="Three hands-free ways to save a thought while driving on iPhone: Siri and Apple Notes, Voice Memos, and Noogat. What each one does well, and how to set it up in a minute." />
+  <meta property="og:image" content="https://noogat.app/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://noogat.app/voice-notes-while-driving/">
+  <meta property="og:url" content="https://noogat.app/voice-notes-while-driving/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I take a note with Siri while my iPhone is locked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. \u201cHey Siri, take a note\u201d works from the lock screen in most setups, and Noogat's \u201cHey Siri, I have a Noogat\u201d saves without opening the app. If Siri asks you to unlock, check Settings \u2192 Siri \u2192 Allow Siri When Locked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this work with CarPlay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CarPlay uses Siri, so you can start any of these with your car's voice button or by saying \u201cHey Siri\u201d."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Siri cut me off mid-sentence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Siri stops listening after a short pause. Say the core idea first, or use Voice Memos for longer thoughts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Noogat free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The free plan saves unlimited ideas with AI tagging and keyword search. Pro adds search by meaning, search by time, related ideas and bulk export."
+      }
+    }
+  ]
+}
+  </script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_shared.css">
+  <style>
+    body { padding-bottom: 6rem; }
+
+    .site-header {
+      padding: 1.75rem 0 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+    .site-header .inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    .site-header a { text-decoration: none; color: inherit; }
+    .site-header .wordmark { font-size: 1.4rem; }
+
+    main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+
+    .hero-block { margin-bottom: 3rem; }
+    .hero-block h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .siri-phrase {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-block .lead {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 1.5rem;
+    }
+    .cta-row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .cta-button:hover { opacity: 0.9; color: #fff; }
+    .cta-secondary {
+      color: var(--brand-purple);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .article-body h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 2.5rem 0 0.75rem;
+    }
+    .article-body p { color: var(--text-secondary); margin-bottom: 1rem; }
+    .article-body ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    .article-body li { color: var(--text-secondary); margin-bottom: 0.5rem; }
+    .article-body strong { color: var(--text); }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand-purple);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .callout p { margin: 0; color: var(--text-secondary); font-style: italic; }
+
+    .scenario-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .scenario-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .scenario-card .emoji { font-size: 1.75rem; margin-bottom: 0.5rem; display: block; }
+    .scenario-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem; }
+    .scenario-card p { font-size: 0.85rem; color: var(--text-secondary); margin: 0; }
+
+    .steps {
+      counter-reset: steps;
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0;
+    }
+    .steps li {
+      counter-increment: steps;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      color: var(--text-secondary);
+    }
+    .steps li::before {
+      content: counter(steps);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.75rem;
+      height: 1.75rem;
+      background: linear-gradient(135deg, #7C22D9, #C91B5B);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .cta-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .cta-block h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+    .cta-block p { color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+    footer {
+      max-width: 760px;
+      margin: 4rem auto 0;
+      padding: 1.5rem 1.25rem 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    footer a { color: var(--text-secondary); margin: 0 0.5rem; font-size: 0.85rem; }
+    footer p { font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem; }
+  </style>
+
+  <script async src="https://traffic.dayjob.dev/js/pa-rzoUHPXrk_Fzabjb3j1iy.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a href="/" class="wordmark">
+        <img src="/assets/logo-transparent.png" alt="Noogat" width="36" height="36">
+        <span class="wordmark-text">Noogat</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero-block">
+      <h1>How to take voice notes while driving, hands-free</h1>
+      <p class="lead">Good ideas show up at red lights. Here are three ways to save one on an iPhone without taking your hands off the wheel or your eyes off the road, and which to pick.</p>
+      <div class="cta-row">
+        <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download free →</a>
+        <a href="/siri-voice-notes/" class="cta-secondary">How the Siri command works →</a>
+      </div>
+    </div>
+
+    <div class="article-body">
+
+      <h2>The short answer</h2>
+      <p>Use your voice and nothing else. On an iPhone that means Siri, started with "Hey Siri" or your car's voice button. What changes between the options is <strong>where the note lands</strong> and <strong>how easy it is to find later</strong>.</p>
+
+      <h2>Option 1: Siri and Apple Notes (built in, free)</h2>
+      <ol class="steps">
+        <li>Say <strong>"Hey Siri, take a note"</strong>, or press and hold your car's voice button if it has CarPlay.</li>
+        <li>Siri asks what you want the note to say. Say it in one go.</li>
+        <li>The text is saved in the Notes app and syncs to your other devices through iCloud.</li>
+      </ol>
+      <p><strong>Good for:</strong> one quick line, like a name or a number. <strong>Watch out for:</strong> Siri stops listening when you pause, so a longer thought can get cut off, and every note lands in one long list that you have to sort later.</p>
+
+      <h2>Option 2: Voice Memos (records audio)</h2>
+      <p>Say <strong>"Hey Siri, record a voice memo"</strong>. Voice Memos keeps recording through pauses, which suits a longer ramble. On recent versions of iOS, Voice Memos can also show a transcript of the recording.</p>
+      <p><strong>Good for:</strong> thinking out loud for a few minutes. <strong>Watch out for:</strong> you end up with audio files with date names, and finding one idea a month later means listening back.</p>
+
+      <h2>Option 3: Noogat (saves, tags and sorts the idea)</h2>
+      <ol class="steps">
+        <li>Install Noogat and sign in once. The Siri phrase is set up for you, with nothing to configure.</li>
+        <li>Say <strong>"Hey Siri, I have a Noogat"</strong>. Siri asks "What's your Noogat?"</li>
+        <li>Say the idea. Noogat saves it without opening the app, and its AI adds tags a few seconds later.</li>
+      </ol>
+      <p><strong>Good for:</strong> ideas you want to find again. Every note is tagged for you, so at home you can filter by tag or search by keyword instead of scrolling a list.</p>
+
+      <h2>Which one to use</h2>
+      <ul>
+        <li><strong>A phone number or a name:</strong> Siri and Apple Notes is fine.</li>
+        <li><strong>A long ramble you'll listen back to:</strong> Voice Memos.</li>
+        <li><strong>Ideas you'll want to act on later:</strong> Noogat, because they arrive tagged and searchable.</li>
+      </ul>
+
+      <div class="callout">
+        <p>Keep it voice-only while the car is moving. Set up whichever option you choose while parked, and follow your local rules on phone use while driving.</p>
+      </div>
+
+      <h2>Tips that make any of these work better</h2>
+      <ul>
+        <li><strong>Say the idea first, details after.</strong> If Siri cuts you off, the important part is already saved.</li>
+        <li><strong>Use a cable or good Bluetooth mic.</strong> Road noise is the main cause of bad transcripts.</li>
+        <li><strong>Review once a day.</strong> Spend two minutes at home turning the day's notes into tasks or deleting them.</li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <h3>Can I take a note with Siri while my iPhone is locked?</h3>
+      <p>Yes. “Hey Siri, take a note” works from the lock screen in most setups, and Noogat's “Hey Siri, I have a Noogat” saves without opening the app. If Siri asks you to unlock, check Settings → Siri → Allow Siri When Locked.</p>
+      <h3>Does this work with CarPlay?</h3>
+      <p>CarPlay uses Siri, so you can start any of these with your car's voice button or by saying “Hey Siri”.</p>
+      <h3>Why does Siri cut me off mid-sentence?</h3>
+      <p>Siri stops listening after a short pause. Say the core idea first, or use Voice Memos for longer thoughts.</p>
+      <h3>Is Noogat free?</h3>
+      <p>Yes. The free plan saves unlimited ideas with AI tagging and keyword search. Pro adds search by meaning, search by time, related ideas and bulk export.</p>
+    </div>
+
+    <div class="cta-block">
+      <h2>Save the idea, keep driving.</h2>
+      <p>Free to download. The Siri phrase works as soon as you sign in.</p>
+      <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download on the App Store →</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="/">Home</a>
+    <a href="/organize-notes/">How Notes Get Organized</a>
+    <a href="/mcp/">MCP Integration</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <p>&copy; 2026 Noogat</p>
+  </footer>
+
+</body>
+</html>

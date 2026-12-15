@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/assets/logo-black.png">
+  <title>How to Make Siri Save Notes to an App Other Than Apple Notes | Noogat</title>
+  <meta name="description" content="Siri sends “take a note” to Apple Notes. Here's how to send voice notes to another app instead, with a free Shortcuts method and apps that have their own Siri phrase.">
+  <meta property="og:title" content="How to Make Siri Save Notes Somewhere Other Than Apple Notes" />
+  <meta property="og:description" content="Siri sends “take a note” to Apple Notes. Here's how to send voice notes to another app instead, with a free Shortcuts method and apps that have their own Siri phrase." />
+  <meta property="og:image" content="https://noogat.app/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://noogat.app/siri-notes-other-apps/">
+  <meta property="og:url" content="https://noogat.app/siri-notes-other-apps/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I change the default notes app for Siri?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. iPhone has no setting for a default notes app. Use the app's own Siri phrase or a shortcut instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Siri add to a note in Obsidian, Bear or Drafts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, through a shortcut that uses Dictate Text and the app's own append or create action, if the app offers one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my shortcut ask me to unlock my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some apps' actions need access to data that iOS protects while the phone is locked. Apps that save notes in the background, like Noogat, avoid this."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Noogat's Siri phrase need any setup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It's ready as soon as you sign in to the app once."
+      }
+    }
+  ]
+}
+  </script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_shared.css">
+  <style>
+    body { padding-bottom: 6rem; }
+
+    .site-header {
+      padding: 1.75rem 0 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+    .site-header .inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    .site-header a { text-decoration: none; color: inherit; }
+    .site-header .wordmark { font-size: 1.4rem; }
+
+    main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+
+    .hero-block { margin-bottom: 3rem; }
+    .hero-block h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .siri-phrase {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-block .lead {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 1.5rem;
+    }
+    .cta-row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .cta-button:hover { opacity: 0.9; color: #fff; }
+    .cta-secondary {
+      color: var(--brand-purple);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .article-body h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 2.5rem 0 0.75rem;
+    }
+    .article-body p { color: var(--text-secondary); margin-bottom: 1rem; }
+    .article-body ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    .article-body li { color: var(--text-secondary); margin-bottom: 0.5rem; }
+    .article-body strong { color: var(--text); }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand-purple);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .callout p { margin: 0; color: var(--text-secondary); font-style: italic; }
+
+    .scenario-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .scenario-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .scenario-card .emoji { font-size: 1.75rem; margin-bottom: 0.5rem; display: block; }
+    .scenario-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem; }
+    .scenario-card p { font-size: 0.85rem; color: var(--text-secondary); margin: 0; }
+
+    .steps {
+      counter-reset: steps;
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0;
+    }
+    .steps li {
+      counter-increment: steps;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      color: var(--text-secondary);
+    }
+    .steps li::before {
+      content: counter(steps);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.75rem;
+      height: 1.75rem;
+      background: linear-gradient(135deg, #7C22D9, #C91B5B);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .cta-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .cta-block h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+    .cta-block p { color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+    footer {
+      max-width: 760px;
+      margin: 4rem auto 0;
+      padding: 1.5rem 1.25rem 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    footer a { color: var(--text-secondary); margin: 0 0.5rem; font-size: 0.85rem; }
+    footer p { font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem; }
+  </style>
+
+  <script async src="https://traffic.dayjob.dev/js/pa-rzoUHPXrk_Fzabjb3j1iy.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a href="/" class="wordmark">
+        <img src="/assets/logo-transparent.png" alt="Noogat" width="36" height="36">
+        <span class="wordmark-text">Noogat</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero-block">
+      <h1>How to make Siri save notes to an app other than Apple Notes</h1>
+      <p class="lead">Say “Hey Siri, take a note” and it goes to Apple Notes. If your notes live somewhere else, you have two ways to change where they land.</p>
+      <div class="cta-row">
+        <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download free →</a>
+        <a href="/noogat-vs-apple-notes/" class="cta-secondary">Noogat compared with Apple Notes →</a>
+      </div>
+    </div>
+
+    <div class="article-body">
+
+      <h2>Why Siri always picks Apple Notes</h2>
+      <p>"Take a note" is a built-in Siri command, and it belongs to Apple Notes. Other apps can't take over that phrase. They can add their own phrases, and you can make your own with the Shortcuts app.</p>
+
+      <h2>Way 1: Use an app's own Siri phrase</h2>
+      <p>Many note apps add a Siri phrase when you install them. Look in the Shortcuts app under <strong>App Shortcuts</strong> to see which phrases each app offers. For example, Noogat adds <strong>"Hey Siri, I have a Noogat"</strong>: Siri asks for the idea, and Noogat saves and tags it without opening.</p>
+      <p><strong>Pros:</strong> nothing to build, and it keeps working after updates. <strong>Cons:</strong> you learn a new phrase for each app.</p>
+
+      <h2>Way 2: Build your own phrase with Shortcuts (free)</h2>
+      <ol class="steps">
+        <li>Open the <strong>Shortcuts</strong> app and tap <strong>+</strong> to make a new shortcut.</li>
+        <li>Add the <strong>Dictate Text</strong> action. This turns what you say into text.</li>
+        <li>Add your note app's action, like "Append to note" or "Create note", and set its text to the <strong>Dictated Text</strong>.</li>
+        <li>Name the shortcut with the words you want to say, for example <strong>"Inbox"</strong>.</li>
+        <li>Say <strong>"Hey Siri, Inbox"</strong> and speak your note.</li>
+      </ol>
+      <p><strong>Pros:</strong> works with any app that has a Shortcuts action, and you pick the phrase. <strong>Cons:</strong> Dictate Text stops when you pause, and some apps' actions need the phone unlocked. Test it once with your phone locked before you rely on it.</p>
+
+      <div class="callout">
+        <p>Avoid the "Ask for Input" action for voice notes. It pops up a text box, which means looking at the screen and breaks hands-free use.</p>
+      </div>
+
+      <h2>Which way to choose</h2>
+      <ul>
+        <li><strong>You want one inbox for every passing thought:</strong> an app with its own phrase, like Noogat, is the least fuss.</li>
+        <li><strong>Your notes must land in a specific app, like Obsidian, Bear or Drafts:</strong> build a shortcut for that app.</li>
+        <li><strong>You want both:</strong> capture with one phrase, then move the notes you keep during a weekly review.</li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <h3>Can I change the default notes app for Siri?</h3>
+      <p>No. iPhone has no setting for a default notes app. Use the app's own Siri phrase or a shortcut instead.</p>
+      <h3>Can Siri add to a note in Obsidian, Bear or Drafts?</h3>
+      <p>Yes, through a shortcut that uses Dictate Text and the app's own append or create action, if the app offers one.</p>
+      <h3>Why does my shortcut ask me to unlock my phone?</h3>
+      <p>Some apps' actions need access to data that iOS protects while the phone is locked. Apps that save notes in the background, like Noogat, avoid this.</p>
+      <h3>Does Noogat's Siri phrase need any setup?</h3>
+      <p>No. It's ready as soon as you sign in to the app once.</p>
+    </div>
+
+    <div class="cta-block">
+      <h2>One phrase for every idea.</h2>
+      <p>Say “Hey Siri, I have a Noogat” and it's saved and tagged. Free to start.</p>
+      <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download on the App Store →</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="/">Home</a>
+    <a href="/organize-notes/">How Notes Get Organized</a>
+    <a href="/mcp/">MCP Integration</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <p>&copy; 2026 Noogat</p>
+  </footer>
+
+</body>
+</html>
