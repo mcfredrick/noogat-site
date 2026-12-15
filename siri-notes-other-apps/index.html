@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" href="/assets/logo-black.png">
   <title>How to Make Siri Save Notes to an App Other Than Apple Notes | Noogat</title>
-  <meta name="description" content="Siri sends “take a note” to Apple Notes. Here's how to send voice notes to another app instead, with a free Shortcuts method and apps that have their own Siri phrase.">
+  <meta name="description" content="Siri sends “take a note” to Apple Notes. Here's how to send voice notes to another app instead: name the app, use its own Siri phrase, or build a free shortcut.">
   <meta property="og:title" content="How to Make Siri Save Notes Somewhere Other Than Apple Notes" />
-  <meta property="og:description" content="Siri sends “take a note” to Apple Notes. Here's how to send voice notes to another app instead, with a free Shortcuts method and apps that have their own Siri phrase." />
+  <meta property="og:description" content="Siri sends “take a note” to Apple Notes. Here's how to send voice notes to another app instead: name the app, use its own Siri phrase, or build a free shortcut." />
   <meta property="og:image" content="https://noogat.app/assets/og-image.png" />
   <meta property="og:type" content="article" />
   <link rel="canonical" href="https://noogat.app/siri-notes-other-apps/">
@@ -19,18 +19,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I change the default notes app for Siri?",
+      "name": "Can I make Siri use another app when I say \u201ctake a note\u201d?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. iPhone has no setting for a default notes app. Use the app's own Siri phrase or a shortcut instead."
+        "text": "Not by changing a setting. Name the app in your request if it supports that, use the app's own phrase, or build a shortcut."
       }
     },
     {
       "@type": "Question",
-      "name": "Can Siri add to a note in Obsidian, Bear or Drafts?",
+      "name": "Can Siri add notes to Bear or Drafts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through a shortcut that uses Dictate Text and the app's own append or create action, if the app offers one."
+        "text": "Yes. Both work with Siri and Shortcuts. Bear's help pages give \u201cCreate a new note in Bear\u201d as an example phrase."
       }
     },
     {
@@ -38,7 +38,7 @@
       "name": "Why does my shortcut ask me to unlock my phone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some apps' actions need access to data that iOS protects while the phone is locked. Apps that save notes in the background, like Noogat, avoid this."
+        "text": "Some apps' actions need data that iOS protects while the phone is locked. Test each shortcut once with the phone locked."
       }
     },
     {
@@ -231,7 +231,7 @@
 
     <div class="hero-block">
       <h1>How to make Siri save notes to an app other than Apple Notes</h1>
-      <p class="lead">Say “Hey Siri, take a note” and it goes to Apple Notes. If your notes live somewhere else, you have two ways to change where they land.</p>
+      <p class="lead">Say “Hey Siri, take a note” and it goes to Apple Notes. If your notes live somewhere else, there are three ways to change where they land.</p>
       <div class="cta-row">
         <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download free →</a>
         <a href="/noogat-vs-apple-notes/" class="cta-secondary">Noogat compared with Apple Notes →</a>
@@ -240,14 +240,17 @@
 
     <div class="article-body">
 
-      <h2>Why Siri always picks Apple Notes</h2>
-      <p>"Take a note" is a built-in Siri command, and it belongs to Apple Notes. Other apps can't take over that phrase. They can add their own phrases, and you can make your own with the Shortcuts app.</p>
+      <h2>Why Siri picks Apple Notes</h2>
+      <p>When you don't name an app, "take a note" goes to Apple Notes. You can't change that, but you can name another app, use a phrase the app provides, or make your own phrase with the Shortcuts app.</p>
 
-      <h2>Way 1: Use an app's own Siri phrase</h2>
-      <p>Many note apps add a Siri phrase when you install them. Look in the Shortcuts app under <strong>App Shortcuts</strong> to see which phrases each app offers. For example, Noogat adds <strong>"Hey Siri, I have a Noogat"</strong>: Siri asks for the idea, and Noogat saves and tags it without opening.</p>
-      <p><strong>Pros:</strong> nothing to build, and it keeps working after updates. <strong>Cons:</strong> you learn a new phrase for each app.</p>
+      <h2>Way 1: Name the app</h2>
+      <p>Some note apps let Siri create notes when you say the app's name. Bear, for example, documents <strong>"Create a new note in Bear"</strong>. Check your app's help pages for the exact wording it supports.</p>
 
-      <h2>Way 2: Build your own phrase with Shortcuts (free)</h2>
+      <h2>Way 2: Use an app's own Siri phrase</h2>
+      <p>Some apps add their own phrases when you install them. Noogat adds <strong>"Hey Siri, I have a Noogat"</strong>: Siri asks for the idea, and Noogat saves and tags it without opening.</p>
+      <p><strong>Pros:</strong> nothing to build. <strong>Cons:</strong> you learn a new phrase for each app.</p>
+
+      <h2>Way 3: Build your own phrase with Shortcuts (free)</h2>
       <ol class="steps">
         <li>Open the <strong>Shortcuts</strong> app and tap <strong>+</strong> to make a new shortcut.</li>
         <li>Add the <strong>Dictate Text</strong> action. This turns what you say into text.</li>
@@ -255,26 +258,22 @@
         <li>Name the shortcut with the words you want to say, for example <strong>"Inbox"</strong>.</li>
         <li>Say <strong>"Hey Siri, Inbox"</strong> and speak your note.</li>
       </ol>
-      <p><strong>Pros:</strong> works with any app that has a Shortcuts action, and you pick the phrase. <strong>Cons:</strong> Dictate Text stops when you pause, and some apps' actions need the phone unlocked. Test it once with your phone locked before you rely on it.</p>
-
-      <div class="callout">
-        <p>Avoid the "Ask for Input" action for voice notes. It pops up a text box, which means looking at the screen and breaks hands-free use.</p>
-      </div>
+      <p><strong>Pros:</strong> works with any app that has a Shortcuts action, and you pick the phrase. <strong>Cons:</strong> Dictate Text stops listening after a pause. Its Stop Listening option offers After Pause, After Short Pause or On Tap, and After Pause gives you the most room to think. Some apps' actions also need the phone unlocked, so test it once with your phone locked before you rely on it.</p>
 
       <h2>Which way to choose</h2>
       <ul>
         <li><strong>You want one inbox for every passing thought:</strong> an app with its own phrase, like Noogat, is the least fuss.</li>
-        <li><strong>Your notes must land in a specific app, like Obsidian, Bear or Drafts:</strong> build a shortcut for that app.</li>
+        <li><strong>Your notes must land in a specific app:</strong> name the app if it supports that, or build a shortcut for it.</li>
         <li><strong>You want both:</strong> capture with one phrase, then move the notes you keep during a weekly review.</li>
       </ul>
 
       <h2>Common questions</h2>
-      <h3>Can I change the default notes app for Siri?</h3>
-      <p>No. iPhone has no setting for a default notes app. Use the app's own Siri phrase or a shortcut instead.</p>
-      <h3>Can Siri add to a note in Obsidian, Bear or Drafts?</h3>
-      <p>Yes, through a shortcut that uses Dictate Text and the app's own append or create action, if the app offers one.</p>
+      <h3>Can I make Siri use another app when I say “take a note”?</h3>
+      <p>Not by changing a setting. Name the app in your request if it supports that, use the app's own phrase, or build a shortcut.</p>
+      <h3>Can Siri add notes to Bear or Drafts?</h3>
+      <p>Yes. Both work with Siri and Shortcuts. Bear's help pages give “Create a new note in Bear” as an example phrase.</p>
       <h3>Why does my shortcut ask me to unlock my phone?</h3>
-      <p>Some apps' actions need access to data that iOS protects while the phone is locked. Apps that save notes in the background, like Noogat, avoid this.</p>
+      <p>Some apps' actions need data that iOS protects while the phone is locked. Test each shortcut once with the phone locked.</p>
       <h3>Does Noogat's Siri phrase need any setup?</h3>
       <p>No. It's ready as soon as you sign in to the app once.</p>
     </div>
