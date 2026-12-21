@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/assets/logo-black.png">
+  <title>How to Turn Voice Memos Into Text on iPhone (Free) | Noogat</title>
+  <meta name="description" content="Transcribe voice memos on iPhone for free with the built-in Voice Memos transcript, record in Apple Notes, or skip the audio and save ideas as text with Siri.">
+  <meta property="og:title" content="How to turn voice memos into text on iPhone" />
+  <meta property="og:description" content="Transcribe voice memos on iPhone for free with the built-in Voice Memos transcript, record in Apple Notes, or skip the audio and save ideas as text with Siri." />
+  <meta property="og:image" content="https://noogat.app/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://noogat.app/transcribe-voice-memos/">
+  <meta property="og:url" content="https://noogat.app/transcribe-voice-memos/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can iPhone transcribe voice memos for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. With iOS 18 or later, Voice Memos shows a transcript on supported models and in supported languages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I copy a voice memo transcript?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the recording, tap the edit button, then the transcription button. Select the text, tap Copy and paste it anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to record audio to get text?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Saying “Hey Siri, take a note” or “Hey Siri, I have a Noogat” saves your words as text with no audio file."
+      }
+    }
+  ]
+}
+  </script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_shared.css">
+  <style>
+    body { padding-bottom: 6rem; }
+
+    .site-header {
+      padding: 1.75rem 0 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+    .site-header .inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    .site-header a { text-decoration: none; color: inherit; }
+    .site-header .wordmark { font-size: 1.4rem; }
+
+    main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+
+    .hero-block { margin-bottom: 3rem; }
+    .hero-block h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .siri-phrase {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-block .lead {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 1.5rem;
+    }
+    .cta-row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .cta-button:hover { opacity: 0.9; color: #fff; }
+    .cta-secondary {
+      color: var(--brand-purple);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .article-body h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 2.5rem 0 0.75rem;
+    }
+    .article-body p { color: var(--text-secondary); margin-bottom: 1rem; }
+    .article-body ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    .article-body li { color: var(--text-secondary); margin-bottom: 0.5rem; }
+    .article-body strong { color: var(--text); }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand-purple);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .callout p { margin: 0; color: var(--text-secondary); font-style: italic; }
+
+    .scenario-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .scenario-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .scenario-card .emoji { font-size: 1.75rem; margin-bottom: 0.5rem; display: block; }
+    .scenario-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem; }
+    .scenario-card p { font-size: 0.85rem; color: var(--text-secondary); margin: 0; }
+
+    .steps {
+      counter-reset: steps;
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0;
+    }
+    .steps li {
+      counter-increment: steps;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      color: var(--text-secondary);
+    }
+    .steps li::before {
+      content: counter(steps);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.75rem;
+      height: 1.75rem;
+      background: linear-gradient(135deg, #7C22D9, #C91B5B);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .cta-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .cta-block h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+    .cta-block p { color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+    footer {
+      max-width: 760px;
+      margin: 4rem auto 0;
+      padding: 1.5rem 1.25rem 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    footer a { color: var(--text-secondary); margin: 0 0.5rem; font-size: 0.85rem; }
+    footer p { font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem; }
+  </style>
+
+  <script async src="https://traffic.dayjob.dev/js/pa-rzoUHPXrk_Fzabjb3j1iy.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a href="/" class="wordmark">
+        <img src="/assets/logo-transparent.png" alt="Noogat" width="36" height="36">
+        <span class="wordmark-text">Noogat</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero-block">
+      <h1>How to turn voice memos into text on iPhone</h1>
+      <p class="lead">Your iPhone can transcribe voice memos for free. Here's how, what it needs, and when you're better off skipping the recording.</p>
+      <div class="cta-row">
+        <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download free →</a>
+        <a href="/siri-voice-notes/" class="cta-secondary">How the Siri command works →</a>
+      </div>
+    </div>
+
+    <div class="article-body">
+
+      <h2>The short answer</h2>
+      <p>On iPhone with iOS 18 or later, the Voice Memos app can transcribe recordings for free on supported models and languages. If you don't need the audio at all, skip the recording and speak the idea straight into a note.</p>
+
+      <h2>Way 1: Voice Memos' built-in transcript (free)</h2>
+      <ol class="steps">
+        <li><strong>Open Voice Memos</strong> and tap the recording.</li>
+        <li><strong>Tap the edit button,</strong> then the transcription button. The transcript of the recording appears.</li>
+        <li><strong>Select the text, tap Copy,</strong> and paste it into any app.</li>
+      </ol>
+      <p>You can also watch the transcript live while you record by tapping the transcription button. And the search button finds recordings whose transcript contains a word, which helps when you can't remember the title.</p>
+      <div class="callout"><p>Transcription needs iOS 18 or later, a supported model, and a supported language such as English, Spanish, French, German, Italian, Portuguese, Japanese, Korean or Chinese. It isn't offered in every country or region.</p></div>
+
+      <h2>Way 2: Record inside Apple Notes</h2>
+      <p>In iOS 18 the Notes app can record audio too. Open a note, tap the paperclip, choose to record audio, and tap the speech bubble to see the transcript. The recording and the text stay together in the note.</p>
+
+      <h2>Way 3: A paid transcription service</h2>
+      <p>Services that use human transcribers, or AI tools aimed at meetings, can handle long interviews with several speakers. You export the memo and upload it, and most charge per minute or by subscription. Before you upload, read how they store and delete recordings, especially for anything personal.</p>
+
+      <h2>Way 4: Skip the audio file</h2>
+      <p>If the memo is really an idea, a to-do or a reminder, the audio is extra work: you record it, transcribe it, then copy the text somewhere you'll see it. Speaking to Siri saves text directly.</p>
+      <ul>
+        <li><strong>“Hey Siri, take a note”</strong> saves the words to Apple Notes.</li>
+        <li><strong>“Hey Siri, I have a Noogat”</strong> saves the words to Noogat, which tags each idea with AI so you can filter and search later.</li>
+      </ul>
+
+      <h2>Which to use</h2>
+      <ul>
+        <li><strong>An interview, a lecture or a song idea you want to hear again:</strong> record it in Voice Memos and use the transcript.</li>
+        <li><strong>A long meeting with several voices:</strong> consider a paid service.</li>
+        <li><strong>Quick ideas you want to act on:</strong> skip the audio and capture text. Noogat's free plan has unlimited ideas, AI tagging and keyword search.</li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <h3>Can iPhone transcribe voice memos for free?</h3>
+      <p>Yes. With iOS 18 or later, Voice Memos shows a transcript on supported models and in supported languages.</p>
+      <h3>How do I copy a voice memo transcript?</h3>
+      <p>Open the recording, tap the edit button, then the transcription button. Select the text, tap Copy and paste it anywhere.</p>
+      <h3>Do I need to record audio to get text?</h3>
+      <p>No. Saying “Hey Siri, take a note” or “Hey Siri, I have a Noogat” saves your words as text with no audio file.</p>
+    </div>
+
+    <div class="cta-block">
+      <h2>Make capturing take seconds.</h2>
+      <p>Free to download. Works with Siri as soon as you sign in.</p>
+      <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download on the App Store →</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="/">Home</a>
+    <a href="/organize-notes/">How Notes Get Organized</a>
+    <a href="/mcp/">MCP Integration</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <p>&copy; 2026 Noogat</p>
+  </footer>
+
+</body>
+</html>

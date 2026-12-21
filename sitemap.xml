@@ -73,4 +73,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://noogat.app/voice-notes-while-walking/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://noogat.app/transcribe-voice-memos/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
 </urlset>
