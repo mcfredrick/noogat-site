@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/assets/logo-black.png">
+  <title>How to Find an Idea You Saved Months Ago on iPhone | Noogat</title>
+  <meta name="description" content="You know you saved it, but not the words you used. How to search Apple Notes, and how Noogat finds ideas by tag or by meaning.">
+  <meta property="og:title" content="How to find an idea you saved months ago on iPhone" />
+  <meta property="og:description" content="You know you saved it, but not the words you used. How to search Apple Notes, and how Noogat finds ideas by tag or by meaning." />
+  <meta property="og:image" content="https://noogat.app/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://noogat.app/find-old-ideas/">
+  <meta property="og:url" content="https://noogat.app/find-old-ideas/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I search notes by meaning for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Noogat’s semantic search is part of Pro. The free plan has keyword search and tag filters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Apple Notes search handwriting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple says it searches typed and handwritten text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "If I cancel Pro, do I lose my ideas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your noogats stay; only Pro features like semantic search stop."
+      }
+    }
+  ]
+}
+  </script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_shared.css">
+  <style>
+    body { padding-bottom: 6rem; }
+
+    .site-header {
+      padding: 1.75rem 0 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+    .site-header .inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    .site-header a { text-decoration: none; color: inherit; }
+    .site-header .wordmark { font-size: 1.4rem; }
+
+    main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+
+    .hero-block { margin-bottom: 3rem; }
+    .hero-block h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .siri-phrase {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-block .lead {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 1.5rem;
+    }
+    .cta-row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C22D9, #C91B5B);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .cta-button:hover { opacity: 0.9; color: #fff; }
+    .cta-secondary {
+      color: var(--brand-purple);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .article-body h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 2.5rem 0 0.75rem;
+    }
+    .article-body p { color: var(--text-secondary); margin-bottom: 1rem; }
+    .article-body ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    .article-body li { color: var(--text-secondary); margin-bottom: 0.5rem; }
+    .article-body strong { color: var(--text); }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand-purple);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .callout p { margin: 0; color: var(--text-secondary); font-style: italic; }
+
+    .scenario-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .scenario-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .scenario-card .emoji { font-size: 1.75rem; margin-bottom: 0.5rem; display: block; }
+    .scenario-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem; }
+    .scenario-card p { font-size: 0.85rem; color: var(--text-secondary); margin: 0; }
+
+    .steps {
+      counter-reset: steps;
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0;
+    }
+    .steps li {
+      counter-increment: steps;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      color: var(--text-secondary);
+    }
+    .steps li::before {
+      content: counter(steps);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.75rem;
+      height: 1.75rem;
+      background: linear-gradient(135deg, #7C22D9, #C91B5B);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .cta-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .cta-block h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+    .cta-block p { color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+    footer {
+      max-width: 760px;
+      margin: 4rem auto 0;
+      padding: 1.5rem 1.25rem 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    footer a { color: var(--text-secondary); margin: 0 0.5rem; font-size: 0.85rem; }
+    footer p { font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem; }
+  </style>
+
+  <script async src="https://traffic.dayjob.dev/js/pa-rzoUHPXrk_Fzabjb3j1iy.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a href="/" class="wordmark">
+        <img src="/assets/logo-transparent.png" alt="Noogat" width="36" height="36">
+        <span class="wordmark-text">Noogat</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero-block">
+      <h1>How to find an idea you saved months ago on iPhone</h1>
+      <p class="lead">You had the idea in March. It’s December, and you can’t remember a single word you used to save it. Here’s how to get it back, and how to save ideas so the next search is easy.</p>
+      <div class="cta-row">
+        <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download free →</a>
+        <a href="/voice-notes-hands-busy/" class="cta-secondary">Save ideas when your hands are busy →</a>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Why old ideas get lost</h2>
+      <p>Most search on your phone matches the exact words in a note. If you saved “bakery logo idea” and search for “bread”, you get nothing. Ideas saved by voice make this worse, because you rarely remember how you phrased them.</p>
+
+      <h2>If the idea is in Apple Notes</h2>
+      <ol class="steps">
+        <li>Open Notes and pull down on the list to show the search field.</li>
+        <li>Type a word you might have used. Apple says Notes searches typed and handwritten text, objects in images, and text in scanned documents.</li>
+        <li>No luck? Try a different word for the same thing, a person’s name, or a place.</li>
+        <li>Scroll by date if you remember roughly when you saved it.</li>
+      </ol>
+
+      <h2>If the idea is in Noogat</h2>
+      <ol class="steps">
+        <li>Open Noogat and search with <strong>keyword search</strong> (free).</li>
+        <li>Or filter by the <strong>tags</strong> AI added when you saved it, like a project or topic.</li>
+        <li>With Pro, use <strong>semantic search</strong>: describe the idea in different words and it finds notes with the same meaning, not just the same words. <strong>Related noogats</strong> then shows ideas close to the one you found.</li>
+      </ol>
+
+      <h2>Save it so you can find it later</h2>
+      <ul>
+        <li><strong>Lead with the noun:</strong> “Logo idea for…”, “Gift for…”, “Fix for…”.</li>
+        <li><strong>Say the name</strong> of the project or person in the note.</li>
+        <li><strong>Review once a week</strong> and delete what’s done.</li>
+      </ul>
+
+      <h2>Free options compared</h2>
+      <ul>
+        <li><strong>Apple Notes:</strong> free and built in, strong text search, but it matches words, not meaning.</li>
+        <li><strong>Voice Memos:</strong> good for long recordings, but you end up with audio to dig through.</li>
+        <li><strong>Noogat:</strong> the free plan has AI tagging, keyword search and tag filters; Pro ($4.99 a month or $49.99 a year) adds semantic search, related noogats and bulk export.</li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <h3>Can I search notes by meaning for free?</h3>
+      <p>Noogat’s semantic search is part of Pro. The free plan has keyword search and tag filters.</p>
+      <h3>Does Apple Notes search handwriting?</h3>
+      <p>Apple says it searches typed and handwritten text.</p>
+      <h3>If I cancel Pro, do I lose my ideas?</h3>
+      <p>No. Your noogats stay; only Pro features like semantic search stop.</p>
+    </div>
+
+    <div class="cta-block">
+      <h2>Make capturing take seconds.</h2>
+      <p>Free to download. Works with Siri as soon as you sign in.</p>
+      <a href="https://apps.apple.com/app/noogat/id6768415092" class="cta-button">Download on the App Store →</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="/">Home</a>
+    <a href="/organize-notes/">How Notes Get Organized</a>
+    <a href="/mcp/">MCP Integration</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <p>&copy; 2026 Noogat</p>
+  </footer>
+
+</body>
+</html>
